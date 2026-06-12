@@ -1,0 +1,28 @@
+{
+  "eval_id": 4,
+  "eval_name": "ref-framework-yuehuo",
+  "prompt": "请按以下要求仿写这篇文章。仿写标题：看完网友的分享，我整个人都不好了。人设：悦活智慧，人设档案在 /Users/mason/Notes/projects/流量主/运营/人设档案/悦活智慧.md。结构复刻方式：B-参考框架（保留主要框架，人设自然浮动）。原文路径：/Users/mason/Notes/Projects/流量主/微信文章收藏/今天又没洗碗/20260506_1716_女骑手越来越多了，说明什么问题？.md。输出一篇完整的仿写文章。注意：你必须严格按照神评论赛道（B类写法）执行——将原文的评论观点型结构转换为「故事收集型」结构（每条独立故事+来源+一句反应），不总结不升华不对故事做道德评判。",
+  "expected_output": "一篇使用悦活智慧人设+神评论赛道结构的完整仿写文章，故事收集型，转述+反应，结尾互动",
+  "assertions": [
+    {
+      "name": "yuehuo-story-collection",
+      "description": "文章结构是故事收集型，每个故事独立成段"
+    },
+    {
+      "name": "yuehuo-source-attribution",
+      "description": "每个故事有明确来源（刷到帖子/网友说/豆瓣等）"
+    },
+    {
+      "name": "yuehuo-no-moralizing",
+      "description": "没有道德评判或总结感悟"
+    },
+    {
+      "name": "yuehuo-varied-reactions",
+      "description": "不同故事配不同类型的反应，不重复同一个词"
+    },
+    {
+      "name": "yuehuo-interaction-ending",
+      "description": "结尾抛回读者互动，不总结不升华"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "eval_id": 2,
+  "eval_name": "ref-framework-migabei",
+  "prompt": "请按以下要求仿写这篇文章。仿写标题：不上班的人，怎么越来越多了。人设：米加贝，人设档案在 /Users/mason/Notes/projects/流量主/运营/人设档案/米加贝.md。结构复刻方式：B-参考框架（保留主要框架，人设自然浮动）。原文路径：/Users/mason/Notes/Projects/流量主/微信文章收藏/今天又没洗碗/20260506_1833_经济越差，辞职不上班的人反而越来越多.md。输出一篇完整的仿写文章。",
+  "expected_output": "一篇使用米加贝人设、参考框架结构的完整仿写文章",
+  "assertions": [
+    {
+      "name": "migabei-direct-quote-opening",
+      "description": "开头是米加贝式直接引语，不铺垫背景"
+    },
+    {
+      "name": "migabei-self-disclosure",
+      "description": "有一段自己的窘境，带具体数字"
+    },
+    {
+      "name": "scenario-replaced-migabei",
+      "description": "案例替换为米加贝档案中的人物和场景"
+    },
+    {
+      "name": "migabei-ending-uncertain",
+      "description": "结尾收在个人感慨+不确定语气"
+    },
+    {
+      "name": "three-different-characters-migabei",
+      "description": "至少使用3个不同人物"
+    }
+  ]
+}

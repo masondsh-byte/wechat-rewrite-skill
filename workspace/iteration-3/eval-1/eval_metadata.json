@@ -1,0 +1,32 @@
+{
+  "eval_id": 1,
+  "eval_name": "fill-template-nanke",
+  "prompt": "请按以下要求仿写这篇文章。仿写标题：没钱了，这3种消费赶紧停。人设：南柯（类米加贝），人设档案在 /Users/mason/Notes/projects/流量主/运营/人设档案/南柯（类米加贝）.md。结构复刻方式：A-填空模板（严格逐段对应）。原文路径：/Users/mason/Notes/Projects/流量主/微信文章收藏/今天又没洗碗/20260506_1830_没钱，就请停止以下3种消费（做到很容易）.md。输出一篇完整的仿写文章。",
+  "expected_output": "一篇使用南柯人设、填空模板结构的完整仿写文章",
+  "assertions": [
+    {
+      "name": "nanke-direct-quote-opening",
+      "description": "开头是南柯式直接引语（昨天在科室+人物+引语），不铺垫背景"
+    },
+    {
+      "name": "nanke-self-disclosure",
+      "description": "有一段自己的窘境描写，附带具体数字"
+    },
+    {
+      "name": "nanke-nnd-placement",
+      "description": "NND或情绪词紧跟自我暴露之后，不用于他人"
+    },
+    {
+      "name": "nanke-ending-uncertain",
+      "description": "结尾是哎+不确定语气"
+    },
+    {
+      "name": "scenario-replaced-nanke",
+      "description": "案例换成了南柯人设档案中的人物和场景，不是原文翻版"
+    },
+    {
+      "name": "three-different-characters-nanke",
+      "description": "至少使用3个不同人物"
+    }
+  ]
+}

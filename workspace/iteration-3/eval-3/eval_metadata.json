@@ -1,0 +1,28 @@
+{
+  "eval_id": 3,
+  "eval_name": "fill-template-tutu",
+  "prompt": "请按以下要求仿写这篇文章。仿写标题：存钱和不存钱，中年以后是两个人生。人设：兔兔，人设档案在 /Users/mason/Notes/projects/流量主/运营/人设档案/兔兔与美食.md。结构复刻方式：A-填空模板（严格逐段对应）。原文路径：/Users/mason/Notes/Projects/流量主/微信文章收藏/今天又没洗碗/20260506_1742_存钱厉害的人，都有一个习惯.md。输出一篇完整的仿写文章。注意：兔兔是全人物中对朱雀最敏感的人设，必须严格遵守叙事驱动、禁止说理、禁止过渡句、对话必须有来有回四条铁律。",
+  "expected_output": "一篇使用兔兔人设的完整仿写文章，叙事驱动无说理，对话往返多回合，有波浪号和感叹",
+  "assertions": [
+    {
+      "name": "tutu-narrative-driven",
+      "description": "文章叙事驱动，有一条生活故事线不依赖论点/说理"
+    },
+    {
+      "name": "tutu-no-reasoning",
+      "description": "没有'不是X是Y''所以说''存款=确定性'等定义式句子"
+    },
+    {
+      "name": "tutu-dialog-roundtrips",
+      "description": "对话至少有往返回合，不是单句转述"
+    },
+    {
+      "name": "tutu-wave-and-exclam",
+      "description": "用了～波浪号和妈呀/啊啊啊等感叹词"
+    },
+    {
+      "name": "tutu-sensory-ending",
+      "description": "结尾有感慨或反问读者，不下结论不定性"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "eval_id": 0,
+  "eval_name": "structure-analysis",
+  "prompt": "请分析这篇文章的结构。输出五项：1. 整体结构（一级逻辑框架）2. 内部论证（每部分的论证方式）3. 典型句式（作者反复使用的表达模式）4. 语言风格（词汇偏好、语气、节奏）5. 可复用模板（完整的写作框架）。文章路径：/Users/mason/Notes/Projects/流量主/微信文章收藏/今天又没洗碗/20260506_1844_第一次对经济下行有了实感.md",
+  "expected_output": "五项结构分析，逐项列出",
+  "assertions": [
+    {
+      "name": "has-five-sections",
+      "description": "输出包含全部五项：整体结构、内部论证、典型句式、语言风格、可复用模板"
+    },
+    {
+      "name": "structure-has-logic-flow",
+      "description": "整体结构部分有清晰的一级逻辑框架"
+    },
+    {
+      "name": "template-is-reusable",
+      "description": "可复用模板部分是结构化框架，不是对原文的复述"
+    },
+    {
+      "name": "language-style-is-specific",
+      "description": "语言风格包含具体词汇偏好或句式节奏分析"
+    }
+  ]
+}
